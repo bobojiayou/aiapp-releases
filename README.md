@@ -14,33 +14,43 @@
 - 登录或配置模型服务，连接兼容接口和模型网关。
 - 通过 MCP 和 Skills 扩展业务能力，连接企业系统与操作流程。
 
-## 当前可下载版本：v0.1.5
+## 通用产品与企业 AI 落地服务
+
+| 层次 | 提供的内容 |
+| --- | --- |
+| binfen 通用产品 | 桌面 Agent、会话、任务、文件、模型连接，以及 MCP 和 Skills 接入与配置 |
+| 企业定制能力 | 业务 MCP、企业知识资料、业务 Skills、模板和验收样例 |
+| 客户交付 | 按客户选择品牌、能力清单、数据目录、模型配置和更新来源 |
+
+具体业务连接器按企业需求装配和验收。蔬东坡 ERP 采购域属于
+[企业 AI 落地案例](docs/enterprise-cases/sdp-purchase.md)，不属于通用版的标准业务功能。
+现有 v0.1.6 历史包仍携带案例资源，构建隔离尚待实施，详情见案例文档。
+
+## 当前可下载版本：v0.1.6
 
 Windows 和 Mac 安装包均已公开，下载无需登录 GitHub。请选择与系统和芯片匹配的文件。
 
 | 平台 | 架构 | 安装包 |
 | --- | --- | --- |
-| Windows 10 1809+ / Windows 11（支持目标） | x64 | [Windows 安装程序](https://github.com/bobojiayou/aiapp-releases/releases/download/v0.1.5/binfen-0.1.5-windows-x64-setup.exe) |
-| macOS 13+ | Apple Silicon（M 系列） | [Mac Apple Silicon DMG](https://github.com/bobojiayou/aiapp-releases/releases/download/v0.1.5/binfen-0.1.5-arm64.dmg) |
-| macOS 13+ | Intel | [Mac Intel DMG](https://github.com/bobojiayou/aiapp-releases/releases/download/v0.1.5/binfen-0.1.5.dmg) |
+| Windows 10 1809+ / Windows 11（支持目标） | x64 | [Windows 安装程序](https://github.com/bobojiayou/aiapp-releases/releases/download/v0.1.6/binfen-0.1.6-windows-x64-setup.exe) |
+| macOS 13+ | Apple Silicon（M 系列） | [Mac Apple Silicon DMG](https://github.com/bobojiayou/aiapp-releases/releases/download/v0.1.6/binfen-0.1.6-arm64.dmg) |
+| macOS 13+ | Intel | [Mac Intel DMG](https://github.com/bobojiayou/aiapp-releases/releases/download/v0.1.6/binfen-0.1.6.dmg) |
 
 Mac 用户可在“苹果菜单 → 关于本机”确认芯片。ZIP 及其他附件见
-[v0.1.5 发布页](https://github.com/bobojiayou/aiapp-releases/releases/tag/v0.1.5)，其他平台请查看历史发行资产。
+[v0.1.6 发布页](https://github.com/bobojiayou/aiapp-releases/releases/tag/v0.1.6)，其他平台请查看历史发行资产。
 
 Windows 安装包尚未配置发布者签名；Mac 安装包尚未完成 Developer ID 签名与 Apple 公证。
 Windows 原生安装与完整业务验收、Mac Intel 原生硬件验收仍待完成，当前版本用于预览与反馈。
 
-## v0.1.6：发布准备中
+## v0.1.6 更新
 
-v0.1.6 的完整说明已准备，安装包尚未公开发布。此时请继续使用上方 v0.1.5 下载入口。
-
-- 内置采购 MCP 支持在界面中配置 ERP 地址、站点与账号，并启动服务、检查工具列表。
+- 完善 MCP 配置机制，支持已装配服务的字段配置、启停和工具检查；具体业务服务由企业交付选择。
 - 新用户默认使用简体中文，保留已保存的语言选择，修复输入框占位文案恢复英文的问题。
 - 统一 binfen 产品品牌，完善本地服务断连后的重试和重启入口。
-- 本地制品包含 Windows x64、Mac Apple Silicon 与 Mac Intel 安装包及更新元数据。
+- 提供 Windows x64、Mac Apple Silicon 与 Mac Intel 安装包及更新元数据。
 
 [阅读 v0.1.6 完整发布说明](docs/releases/v0.1.6.md)：包含功能、安装包选择、安装与升级步骤、
-采购 MCP 启用方式、14 个分发附件、文件校验和各平台验证范围。
+扩展能力边界、14 个分发附件、文件校验和各平台验证范围。
 
 ## 安装与更新
 
